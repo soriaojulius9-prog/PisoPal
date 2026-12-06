@@ -1,0 +1,36 @@
+{
+    "flutter": {
+        "platforms": {
+            "android": {
+                "default": {
+                    "projectId": "pisopal-68570",
+                    "appId": "1:422705711337:android:2fab12aff6bef256fa0878",
+                    "fileOutput": "android/app/google-services.json"
+                }
+            },
+            "dart": {
+                "lib/firebase_options.dart": {
+                    "projectId": "pisopal-68570",
+                    "configurations": {
+                        "android": "1:422705711337:android:2fab12aff6bef256fa0878",
+                        "web": "1:422705711337:web:6eb99c96245cc93cfa0878"
+                    }
+                }
+            }
+        }
+    },
+    "hosting": {
+        "public": "build/web",
+        "ignore": [
+            "firebase.json",
+            "*/.",
+            "*/node_modules/*"
+        ],
+        "rewrites": [
+            {
+                "source": "**",
+                "destination": "/index.html"
+            }
+        ]
+    }
+}

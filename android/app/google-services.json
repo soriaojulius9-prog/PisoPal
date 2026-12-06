@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "422705711337",
+    "project_id": "pisopal-68570",
+    "storage_bucket": "pisopal-68570.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:422705711337:android:2fab12aff6bef256fa0878",
+        "android_client_info": {
+          "package_name": "com.example.pisopal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhHuQvfjMEA8-Co85krrb55rcgU15-Yoo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
